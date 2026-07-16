@@ -16,3 +16,12 @@ All product files written and internally consistent: skill (`skills/council/SKIL
 ## Blockers
 
 None.
+
+---
+
+## Session handoff 2026-07-15
+
+- Done: repo scaffolded, committed (d2c5283), published public to https://github.com/ninaneev/council (MIT where applicable)
+
+- Known broken: nothing known; no verification run in a clean session yet
+- Next session: Clean-session verification run per docs/INSTALL.md verification prompt, then script the demo video.

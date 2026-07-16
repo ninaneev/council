@@ -37,3 +37,5 @@ The product thesis: AI sycophancy is not fixed by asking for honesty; it's fixed
 ## State
 
 See STATUS.md. v1 scaffold is complete and installable; nothing here has shipped publicly yet.
+
+_Last updated: 2026-07-15 — v1 published to https://github.com/ninaneev/council. Business model: repos free/open source; revenue = €149 guided install per system + €1,500 Full Stack Install flagship (sold via ninaneev.github.io, Stripe pending)._
